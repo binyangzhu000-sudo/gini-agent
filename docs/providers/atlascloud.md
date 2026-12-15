@@ -5,7 +5,7 @@ Atlas Cloud is an OpenAI-compatible API-key provider. Gini talks to
 
 ## Step 1 - Get an API key
 
-1. Sign in to the [Atlas Cloud console](https://www.atlascloud.ai/console/api-keys).
+1. Sign in to the [Atlas Cloud console](https://www.atlascloud.ai/console/api-keys?utm_source=github&utm_medium=link&utm_campaign=gini-agent).
 2. Create an API key and copy it.
 3. Check the live model catalog in Atlas Cloud before pinning a model for
    production use.
